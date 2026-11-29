@@ -40,7 +40,23 @@
 | **Uploadgig** | `uploadgig.com` | [Uploadgig 在线解析](https://ksrgszk.cn/app/uploadgig/) |
 | **MEGA** | `mega.nz` | [MEGA 在线解析](https://ksrgszk.cn/app/mega/) |
 | **MediaFire** | `mediafire.com` | [MediaFire 在线解析](https://ksrgszk.cn/app/mediafire/) |
-| **更多网盘** | Alfafile / Daofile / Wdupload / Takefile / Xubster / Ex-load / Filespace / Filesmonster / Novafile / Hotlink / Extmatrix / Upstore / Wayshare | [查看全部支持状态](https://ksrgszk.cn/pans/) |
+| **Alfafile** | `alfafile.net` | [Alfafile 在线解析](https://ksrgszk.cn/app/alfafile/) |
+| **Daofile** | `daofile.com` | [Daofile 在线解析](https://ksrgszk.cn/app/daofile/) |
+| **Wdupload / Emload** | `wdupload.com` / `emload.com` | [Wdupload 在线解析](https://ksrgszk.cn/app/wdupload/) |
+| **Takefile** | `takefile.link` | [Takefile 在线解析](https://ksrgszk.cn/app/takefile/) |
+| **Xubster** | `xubster.com` | [Xubster 在线解析](https://ksrgszk.cn/app/xubster/) |
+| **Ex-Load** | `ex-load.com` / `container.cool` | [Ex-Load 在线解析](https://ksrgszk.cn/app/exload/) |
+| **Filespace** | `filespace.com` | [Filespace 在线解析](https://ksrgszk.cn/app/filespace/) |
+| **FilesMonster** | `filesmonster.com` | [FilesMonster 在线解析](https://ksrgszk.cn/app/filesmonster/) |
+| **Novafile** | `novafile.org` / `nfile.cc` | [Novafile 在线解析](https://ksrgszk.cn/app/novafile/) |
+| **Hotlink** | `hotlink.cc` | [Hotlink 在线解析](https://ksrgszk.cn/app/hotlink/) |
+| **Extmatrix** | `extmatrix.com` | [Extmatrix 在线解析](https://ksrgszk.cn/app/extmatrix/) |
+| **Upstore** | `upstore.net` / `upsto.re` | [Upstore 在线解析](https://ksrgszk.cn/app/upstore/) |
+| **Wayshare** | `wayshare.cc` | [Wayshare 在线解析](https://ksrgszk.cn/app/wayshare/) |
+
+### 更新日志
+- **v1.1.0**：补全全部 23 个海外网盘（免空）名称与域名说明；新增 MEGA 等 SPA 单页网盘路由变化监听，切换文件页自动更新悬浮按钮与链接。
+- **v1.0.0**：首次发布，支持 23 个海外网盘右下角一键跳转解析。
 
 ---
 
