@@ -3,12 +3,12 @@
 // @name:zh-TW   ee代下助手 - 海外免空一鍵滿速下載
 // @name:en      ee-daixia Helper - Fast FileHost Direct Download
 // @namespace    https://ksrgszk.cn/
-// @version      1.1.0
-// @description  在 Rapidgator、Nitroflare、KatFile、Keep2Share、Fboom、Turbobit、Filejoker、Uploadgig、MEGA、MediaFire、Alfafile、Daofile、Wdupload、Takefile、Xubster、Ex-Load、Filespace、FilesMonster、Novafile、Hotlink、Extmatrix、Upstore、Wayshare 等 23 个海外网盘（免空）页面自动添加「使用 ee代下 满速下载」悬浮按钮，一键解析多线路高速直链。
-// @description:zh-TW 在 Rapidgator、Nitroflare、KatFile、Keep2Share、Fboom、Turbobit、Filejoker、Uploadgig、MEGA、MediaFire、Alfafile、Daofile、Wdupload、Takefile、Xubster、Ex-Load、Filespace、FilesMonster、Novafile、Hotlink、Extmatrix、Upstore、Wayshare 等 23 個海外免空頁面自動加入一鍵滿速代下按鈕，支援 IDM / aria2c 多線程下載。
-// @description:en Add a floating "Fast Download via ee-daixia" button on Rapidgator, Nitroflare, KatFile, Keep2Share, Fboom, Turbobit, Filejoker, Uploadgig, MEGA, MediaFire, Alfafile, Daofile, Wdupload, Takefile, Xubster, Ex-Load, Filespace, FilesMonster, Novafile, Hotlink, Extmatrix, Upstore, and Wayshare pages.
+// @version      1.2.0
+// @description  在 Rapidgator、Nitroflare、KatFile、Keep2Share、Fboom、Turbobit、Filejoker、Uploadgig、Hitfile、DepositFiles、Fikper、Tezfiles、MEGA、MediaFire、Alfafile、Daofile、Wdupload、Takefile、Xubster、Ex-Load、Filespace、FilesMonster、Novafile、Hotlink、Extmatrix、Upstore、Wayshare 等 27 个海外网盘（免空）页面自动添加「使用 ee代下 满速下载」悬浮按钮，一键解析多线路高速直链。
+// @description:zh-TW 在 Rapidgator、Nitroflare、KatFile、Keep2Share、Fboom、Turbobit、Filejoker、Uploadgig、Hitfile、DepositFiles、Fikper、Tezfiles、MEGA、MediaFire、Alfafile、Daofile、Wdupload、Takefile、Xubster、Ex-Load、Filespace、FilesMonster、Novafile、Hotlink、Extmatrix、Upstore、Wayshare 等 27 個海外免空頁面自動加入一鍵滿速代下按鈕，支援 IDM / aria2c 多線程下載。
+// @description:en Add a floating "Fast Download via ee-daixia" button on 27 FileHost sites including Rapidgator, Nitroflare, KatFile, Keep2Share, Fboom, Turbobit, Filejoker, Uploadgig, Hitfile, DepositFiles, Fikper, Tezfiles, MEGA, MediaFire, Alfafile, Daofile, Wdupload, Takefile, Xubster, Ex-Load, Filespace, FilesMonster, Novafile, Hotlink, Extmatrix, Upstore, and Wayshare.
 // @author       ee代下
-// @homepageURL  https://ksrgszk.cn/
+// @homepageURL  https://ksrgszk.cn/tools/userscript/
 // @supportURL   https://ksrgszk.cn/help/
 // @downloadURL  https://raw.githubusercontent.com/815101909/ee-daixia-helper/main/ee-daixia-helper.user.js
 // @updateURL    https://raw.githubusercontent.com/815101909/ee-daixia-helper/main/ee-daixia-helper.user.js
@@ -80,6 +80,20 @@
 // @match        *://*.upsto.re/*
 // @match        *://wayshare.cc/*
 // @match        *://*.wayshare.cc/*
+// @match        *://hitfile.net/*
+// @match        *://*.hitfile.net/*
+// @match        *://hil.to/*
+// @match        *://*.hil.to/*
+// @match        *://depositfiles.com/*
+// @match        *://*.depositfiles.com/*
+// @match        *://dfiles.eu/*
+// @match        *://*.dfiles.eu/*
+// @match        *://dfiles.ru/*
+// @match        *://*.dfiles.ru/*
+// @match        *://fikper.com/*
+// @match        *://*.fikper.com/*
+// @match        *://tezfiles.com/*
+// @match        *://*.tezfiles.com/*
 // ==/UserScript==
 
 (function () {

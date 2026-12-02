@@ -1,8 +1,9 @@
 # ee代下助手（Tampermonkey / Violentmonkey 油猴脚本）
 
-在 **Rapidgator、Nitroflare、KatFile、Keep2Share、Fboom、Turbobit、Filejoker** 等 23 个海外网盘（免空）文件页面右下角自动添加一个 **「⚡ 使用 ee代下 满速下载」** 悬浮按钮，点击即可一键跳转到 [ee代下中转平台](https://ksrgszk.cn/) 自动填入当前链接解析高速直链。
+在 **Rapidgator、Nitroflare、KatFile、Keep2Share、Fboom、Turbobit、Filejoker、Hitfile、DepositFiles、Fikper、Tezfiles** 等 27 个海外网盘（免空）文件页面右下角自动添加一个 **「⚡ 使用 ee代下 满速下载」** 悬浮按钮，点击即可一键跳转到 [ee代下中转平台](https://ksrgszk.cn/) 自动填入当前链接解析高速直链。
 
 - 官网主页：<https://ksrgszk.cn/>
+- 油猴脚本官方介绍页：<https://ksrgszk.cn/tools/userscript/>
 - 实时网盘支持状态与倍率查询：<https://ksrgszk.cn/pans/>
 - IDM / aria2c 满速下载教学：<https://ksrgszk.cn/help/>
 
@@ -12,7 +13,7 @@
 
 - **一键直达解析**：无需手动复制粘贴网盘网址，点击右下角悬浮按钮自动带上当前链接进入代下中心。
 - **零侵入 & 零权限**：采用 `@grant none` 与 Shadow DOM 样式隔离，不读取任何 Cookie、不篡改原网页内容、不收集任何隐私数据。
-- **覆盖 23+ 主流海外网盘（免空）**：同时兼容常用镜像短链域名（如 `rg.to`、`k2s.cc`、`turb.to`、`nitro.download`、`katfile.cloud` 等）。
+- **覆盖 27+ 主流海外网盘（免空）**：同时兼容常用镜像短链域名（如 `rg.to`、`k2s.cc`、`turb.to`、`hil.to`、`dfiles.eu`、`nitro.download`、`katfile.cloud` 等）。
 - **可随时关闭**：支持点击右侧 `×` 一键隐藏当前页面的悬浮按钮。
 
 ---
@@ -53,8 +54,13 @@
 | **Extmatrix** | `extmatrix.com` | [Extmatrix 在线解析](https://ksrgszk.cn/app/extmatrix/) |
 | **Upstore** | `upstore.net` / `upsto.re` | [Upstore 在线解析](https://ksrgszk.cn/app/upstore/) |
 | **Wayshare** | `wayshare.cc` | [Wayshare 在线解析](https://ksrgszk.cn/app/wayshare/) |
+| **Hitfile** | `hitfile.net` / `hil.to` | [Hitfile 在线解析](https://ksrgszk.cn/app/hitfile/) |
+| **DepositFiles** | `depositfiles.com` / `dfiles.eu` / `dfiles.ru` | [DepositFiles 在线解析](https://ksrgszk.cn/app/depositfiles/) |
+| **Fikper** | `fikper.com` | [Fikper 在线解析](https://ksrgszk.cn/app/fikper/) |
+| **Tezfiles** | `tezfiles.com` | [Tezfiles 在线解析](https://ksrgszk.cn/app/tezfiles/) |
 
 ### 更新日志
+- **v1.2.0**：新增 **Hitfile (`hitfile.net` / `hil.to`)、DepositFiles (`depositfiles.com` / `dfiles.eu` / `dfiles.ru`)、Fikper (`fikper.com`)、Tezfiles (`tezfiles.com`)** 4 家海外网盘（免空）一键解析支持，覆盖总数增至 27 家；上线官网专属脚本说明页。
 - **v1.1.0**：补全全部 23 个海外网盘（免空）名称与域名说明；新增 MEGA 等 SPA 单页网盘路由变化监听，切换文件页自动更新悬浮按钮与链接。
 - **v1.0.0**：首次发布，支持 23 个海外网盘右下角一键跳转解析。
 
